@@ -1,0 +1,16 @@
+.stApp { background: radial-gradient(1200px 600px at 10% -10%, #14204a 0%, #0b1020 55%) fixed; color: #e5e9f5; }
+section[data-testid="stSidebar"] { background: #0a0f1f; border-right: 1px solid #1c2748; }
+h1, h2, h3 { letter-spacing: -0.01em; }
+.sx-brand { font-size: 1.6rem; font-weight: 800; background: linear-gradient(90deg,#60a5fa,#a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.sx-sub { color:#8b97b8; font-size:.8rem; margin-bottom:1rem; }
+.sx-card { background: linear-gradient(180deg,#121a35,#0f1630); border:1px solid #1f2b52; border-radius:14px; padding:16px 18px; }
+.sx-kpi-label { color:#8b97b8; font-size:.75rem; text-transform:uppercase; letter-spacing:.08em; }
+.sx-kpi-value { font-size:2rem; font-weight:700; line-height:1.2; }
+.sx-chip { display:inline-block; padding:2px 10px; border-radius:999px; font-size:.75rem; font-weight:700; margin-right:6px; }
+.sx-critical { background:#451a1a; color:#fca5a5; border:1px solid #b91c1c; }
+.sx-high { background:#43250f; color:#fdba74; border:1px solid #ea580c; }
+.sx-medium { background:#3d3210; color:#fde047; border:1px solid #ca8a04; }
+.sx-low { background:#10331f; color:#86efac; border:1px solid #16a34a; }
+.sx-status { background:#1b2550; color:#a5b4fc; border:1px solid #3b4a8c; }
+.sx-note { color:#8b97b8; font-size:.8rem; }
+div[data-testid="stDataFrame"] { border:1px solid #1f2b52; border-radius:10px; }
