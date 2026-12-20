@@ -7,6 +7,12 @@ timeline → notes → PDF/JSON report.
 > **Defensive, educational tool.** Detections are simple, threshold-based heuristics. They will miss attacks and
 > produce false positives. Risk scores are triage aids, **not** probabilities of compromise.
 
+## Screenshots
+
+![Dashboard](docs/dashboard.png)
+
+![Incident investigation](docs/incident.png)
+
 ## Architecture
 ```
 Streamlit UI (frontend/)  ──HTTP──►  FastAPI (app/api)  ──►  Services (app/db/services.py)  ──►  SQLAlchemy (SQLite / PostgreSQL)
